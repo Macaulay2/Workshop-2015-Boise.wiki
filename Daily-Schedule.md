@@ -1,0 +1,92 @@
+<table border="1">
+<tr>
+<td></td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+<td>Saturday</td>
+<td>Sunday</td>
+</tr>
+<tr>
+<td>7:30-8:30 </td>
+<td rowspan=6>Arriving</td>
+<td>Breakfast at Workshop</td>
+<td>Breakfast (on your own)</td>
+<td>Breakfast (on your own)</td>
+<td>Breakfast (on your own)</td>
+<td rowspan=10>Departing</td>
+</tr>
+<tr>
+<td>8:30-9:30</td>
+<td>Intro to the workshop</td>
+<td>Presentations</td>
+<td>Ask Dan & Mike</td>
+<td>Presentations</td>
+</tr>
+<tr>
+<td>9:30-10:00</td>
+<td>Coffee and registration</td>
+<td>Break</td>
+<td>Break</td>
+<td>Break</td>
+</tr>
+<tr>
+<td>10:30-12:00</td>
+<td>Projects</td>
+<td>Projects</td>
+<td>Projects</td>
+<td>Projects</td>
+</tr>
+<tr>
+<td>12:00-14:00</td>
+<td>Lunch (on your own)</td>
+<td>Lunch (on your own)</td>
+<td>Lunch (on your own)</td>
+<td>Lunch (on your own)</td>
+</tr>
+<tr>
+<td>14:00-15:00</td>
+<td rowspan = 2>Projects</td>
+<td>Colloquium</td>
+<td>Presentations</td>
+<td>Presentations</td>
+</tr>
+<tr>
+<td>15:00-16:15</td>
+<td rowspan=3></td>
+<td>Projects</td>
+<td>Projects</td>
+<td>Projects</td>
+</tr>
+<tr>
+<td>16:15-16:45</td>
+<td>Break</td>
+<td>Break</td>
+<td>Break</td>
+<td>Future of M2</td>
+</tr>
+<tr>
+<td>16:45-18:00</td>
+<td>Projects</td>
+<td>Projects</td>
+<td>Projects</td>
+<td>Future of M2 & Closing</td>
+</tr>
+<tr>
+<td>&ge; 18:00 </td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</table>
+
+## Presentation Speakers
+
+TBA
+
+## Location
+
+Wednesday, Thursday, and Friday activities will be in the Imagination Lab in Skaggs Hall (2nd floor). Saturday activities will be in the Multipurpose building (MP) 211 (also reserved: 207, 210).
