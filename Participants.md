@@ -1,0 +1,44 @@
+<table border="1">
+<tr><th>Name</th><th>Affiliation</th></tr>
+<tr><td>Hiro Abo</td><td>University of Idaho</td></tr>
+<tr><td>Praise Adeyemo</td><td>Texas A&M University</td></tr>
+<tr><td>Brett Barwick</td><td>University of South Carolina Upstate</td></tr>
+<tr><td>Erin Bela</td><td>University of Notre Dame</td></tr>
+<tr><td>Daniel Irving Bernstein</td><td>North Carolina State University</td></tr>
+<tr><td>Nathan Bliss</td><td>University of Illinois at Chicago</td></tr>
+<tr><td>David Bruce</td><td>University of Wisconsin</td></tr>
+<tr><td>Taylor Brysiewicz</td><td>Texas A&M University</td></tr>
+<tr><td>Suprajo Das</td><td>University of Missouri</td></tr>
+<tr><td>Michael DiPasquale</td><td>UIUC</td></tr>
+<tr><td>Eliana Duarte</td><td>UIUC</td></tr>
+<tr><td>Nathan Fieldsteel</td><td>UIUC</td></tr>
+<tr><td>Dan Grayson</td><td>UIUC</td></tr>
+<tr><td>Nathan Grieve</td><td>McGill University</td></tr>
+<tr><td>Corey Harris</td><td>Florida State University</td></tr>
+<tr><td>Daniel Hernandez</td><td>University of Utah</td></tr>
+<tr><td>Brent Holmes</td><td>University of Kansas</td></tr>
+<tr><td>Svenja Huntemann</td><td>Dalhousie University</td></tr>
+<tr><td>Zhibek Kadyrsizova</td><td>University of Michigan</td></tr>
+<tr><td>Anna Kazanova</td><td>University of Georgia</td></tr>
+<tr><td>Robert Krone</td><td>Georgia Tech</td></tr>
+<tr><td>Cesar Lozano Huerta</td><td>Harvard University, UNAM</td></tr>
+<tr><td>Nicolette Meshkat</td><td>North Carolina State University</td></tr>
+<tr><td>Ata Firat Pir</td><td>Texas A&M University</td></tr>
+<tr><td>Jeff Poskin</td><td>University of Wisconsin</td></tr>
+<tr><td>Benjamin Reames</td><td>Auburn University</td></tr>
+<tr><td>Jeff Sommars</td><td> University of Illinois at Chicago</td></tr>
+<tr><td>Mike Stillman</td><td>Cornell</td></tr>
+<tr><td>Branden Stone</td><td>Adelphi University</td></tr>
+<tr><td>David Swinarski</td><td>Fordham University</td></tr>
+<tr><td>Zach Teitler</td><td>Boise State University</td></tr>
+<tr><td>Julio Urenda</td><td>New Mexico State University</td></tr>
+<tr><td>Jan Verschelde</td><td>University of Illinois at Chicago</td></tr>
+<tr><td>Robert Walker</td><td>University of Michigan at Ann Arbor</td></tr>
+<tr><td>Gwyneth Whieldon</td><td>Hood College</td></tr>
+<tr><td>Robert Williams</td><td>Texas A&M University</td></tr>
+<tr><td>Emily Witt</td><td>University of Utah</td></tr>
+</table>
+
+Map of [http://mapfling.com/qzxsfds participant locations].
+
+[http://wiki.macaulay2.com/Macaulay2/index.php?title=Boise2015_-_Main_Page Return to the Main Boise2015 page]
