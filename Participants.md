@@ -39,6 +39,4 @@
 <tr><td>Emily Witt</td><td>University of Utah</td></tr>
 </table>
 
-Map of [http://mapfling.com/qzxsfds participant locations].
-
-[http://wiki.macaulay2.com/Macaulay2/index.php?title=Boise2015_-_Main_Page Return to the Main Boise2015 page]
+Map of [participant locations](http://mapfling.com/qzxsfds).
