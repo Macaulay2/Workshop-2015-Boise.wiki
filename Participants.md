@@ -2,6 +2,7 @@
 <tr><th>Name</th><th>Affiliation</th></tr>
 <tr><td>Hiro Abo</td><td>University of Idaho</td></tr>
 <tr><td>Praise Adeyemo</td><td>Texas A&M University</td></tr>
+<tr><td>Roberto Barrera</td><td>Texas A&M University</td></tr>
 <tr><td>Brett Barwick</td><td>University of South Carolina Upstate</td></tr>
 <tr><td>Erin Bela</td><td>University of Notre Dame</td></tr>
 <tr><td>Daniel Irving Bernstein</td><td>North Carolina State University</td></tr>
