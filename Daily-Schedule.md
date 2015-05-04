@@ -32,7 +32,7 @@
 <td>Break</td>
 </tr>
 <tr>
-<td>10:30-12:00</td>
+<td>10:00-12:00</td>
 <td>Projects</td>
 <td>Projects</td>
 <td>Projects</td>
