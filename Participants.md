@@ -40,4 +40,4 @@
 <tr><td>Emily Witt</td><td>University of Utah</td></tr>
 </table>
 
-Map of [participant locations](http://mapfling.com/qzxsfds).
+Map of [participant locations](http://www.zeemaps.com/view?group=1442275&x=-98.616070&y=36.331911&z=14).
