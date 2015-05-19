@@ -89,4 +89,7 @@ TBA
 
 ## Location
 
-Wednesday, Thursday, and Friday activities will be in the Imagination Lab in Skaggs Hall (2nd floor). Saturday activities will be in the Multipurpose building (MP) 211 (also reserved: 207, 210).
+Wednesday, Thursday, and Friday activities will be in the Imagination Lab in the Micron Business & Economics Building (MBEB). Saturday activities will be in the Multipurpose Classroom Building (MPCB), room 211, 207, and 210.
+
+* [Printable campus map](https://web.boisestate.edu/campusmap/Content/PrintableMaps/BSU_Campus_Map.pdf)
+* [Interactive campus map](https://web.boisestate.edu/campusmap)
