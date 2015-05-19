@@ -1,54 +1,54 @@
-### Algebraic Combinatorics
+### [[Algebraic Combinatorics|AlgebraicCombinatorics]]
 * Taylor Brysiewicz
 * Svenja Huntemann
 * Robert Krone
 
-### Positive Characteristic
+### [[Positive Characteristic|PositiveCharacteristic]]
 * Erin Bela
 * David Bruce
 * Daniel Hernandez
 * Emily Witt
 
-### Inverse Systems
+### [[Inverse Systems|InverseSystems]]
 * Hirotachi Abo
 * Roberto Barrera
 * Benjamin Reames
 * Zach Teitler
 
-### PHCpack
+### [[PHCpack|PHCpack]]
 * Nicolette Meshkat
 * Jeff Sommars
 * Jan Verschelde
 
-### Power Series
+### [[Power Series|PowerSeries]]
 * Suprajo Das
 * Nathan Grieve
 * Brent Holmes
 
-### Quantum Cohomology
+### [[Quantum Cohomology|QuantumCohomology]]
 * Corey Harris
 * Anna Kazanova
 * David Swinarski
 * Robert Williams
 
-### Splines
+### [[Splines|Splines]]
 * Daniel Irving Bernstein
 * Michael DiPasquale
 * Eliana Duarte
 * Gwyneth Whieldon
 
-### Toric Varieties
+### [[Toric Varieties|ToricVarieties]]
 * Nathan Bliss
 * Nathan Fieldsteel
 * Jeff Poskin
 * Robert Walker
 
-### Versal Deformations
+### [[Versal Deformations|VersalDeformations]]
 * Zhibek Kadyrsizova
 * Cesar Lozano Huerta
 * Julio Urenda
 
-### Visualize
+### [[Visualize|Visualize]]
 * Ata Firat Pir
 * Branden Stone
 * Bret Barwick
