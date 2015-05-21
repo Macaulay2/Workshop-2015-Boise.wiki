@@ -31,7 +31,7 @@
 <tr><td>Mike Stillman</td><td>Cornell</td></tr>
 <tr><td>Branden Stone</td><td>Adelphi University</td></tr>
 <tr><td>David Swinarski</td><td>Fordham University</td></tr>
-<tr><td>Zach Teitler</td><td>Boise State University</td></tr>
+<tr><td><a href="https://math.boisestate.edu/~zteitler/">Zach Teitler</a></td><td>Boise State University</td></tr>
 <tr><td>Julio Urenda</td><td>New Mexico State University</td></tr>
 <tr><td>Jan Verschelde</td><td>University of Illinois at Chicago</td></tr>
 <tr><td>Robert Walker</td><td>University of Michigan at Ann Arbor</td></tr>
