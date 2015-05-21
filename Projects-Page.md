@@ -13,7 +13,7 @@
 * Hirotachi Abo
 * Roberto Barrera
 * Benjamin Reames
-* Zach Teitler
+* [Zach Teitler](https://math.boisestate.edu/~zteitler/)
 
 ### [[PHCpack|PHCpack]]
 * Nicolette Meshkat
