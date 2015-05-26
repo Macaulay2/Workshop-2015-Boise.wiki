@@ -22,7 +22,7 @@ One other paper which would be nice (and hopefully fairly easy) to incorporate i
 # Suggestions for Workshop Tasks
 There are two primary bodies of code (of which I am aware) for performing spline computations.  Hal Schenck has a bunch of code for doing spline computations on simplicial complexes, and I have a bunch of code for doing spline computations on polyhedral complexes.
 
-A reasonable goal is to get an initial merger these two bodies of code into one package.  Some of this should be copy-and-paste, but maybe we will decide to rewrite certain pieces of the code altogether.  I've suggested priorities for the various functions.
+A reasonable goal for the workshop is to get an initial merger these two bodies of code into one package.  Some of this should be copy-and-paste, but maybe we will decide to rewrite certain pieces of the code altogether.  I suggest a number of tasks with priorities attached to them below; group members please add/comment as you wish.
 
 # Tasks for which existing code should be merged
 
@@ -43,12 +43,14 @@ OUTPUT: Matrix whose columns generate the module of splines
 NOTES: This is (quickly) done by taking generators of kernel of the spline matrix and getting rid of superfluous entries that encode 'cofactors.'
 
 **Task 1'': Table of Hilbert Function values**
+
 INPUT: Polytopal complex P, smoothness parameter r, two integers n<m
 OUTPUT: A table of Hilbert function values dim C^r_d(P) for d between n and m.
 
 NOTES: Unsure whether this should be a separate function.  Perhaps this function should also indicate when the Hilbert Polynomial of C^r(P) gives the correct value for dim C^r_d(P).
 
 **Task 2: The Spline Complex (High Priority)**
+
 INPUT: Same as for spline matrix
 OUTPUT: The Schenck-Stillman chain complex R/J whose top homology is the splines over the subdivision P
 
@@ -113,4 +115,4 @@ NOTES: This could call the generalized splines function from Task 6.  There is a
 
 This doesn't fall under splines proper, but it would be nice to have some interaction with an open-source graphics program which draws the polytopal complexes.  I have some code snippets to produce pictures in Mathematica, but not everybody has access to Mathematica.
 
-Any more ideas for things we should do?
+Any more ideas?
