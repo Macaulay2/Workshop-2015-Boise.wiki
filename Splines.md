@@ -76,7 +76,7 @@ I haven't looked at this yet but there is some existing code thanks to Alexei Ko
 
 # Tasks without existing code
 
-**Task 6: Generalized Splines Function (Medium-High Priority)**
+**Task 6: Generalized Splines (Medium-High Priority)**
 
 INPUT: A graph G whose edges are labelled by ideals of a ring R (say a domain).
 OUTPUT: The ring of generalized splines on G (or a matrix whose kernel is this ring)
@@ -90,7 +90,7 @@ OUTPUT:  The module of splines which are differentiable of order r across edges 
 
 NOTES:  There is considerable interest in such splines in approximation theory.  This may not be too difficult to do.
 
-**Task 8: Locally Supported Splines Function (Low Priority)**
+**Task 8: Locally Supported Splines (Low Priority)**
 
 INPUT: A simplicial complex P, a smoothness parameter r, and a degree d
 OUTPUT: A locally supported (star-supported) basis for the splines of degree d, or an indication that no such basis exists.
