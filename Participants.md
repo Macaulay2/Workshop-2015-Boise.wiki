@@ -30,7 +30,7 @@
 <tr><td>Jeff Sommars</td><td> University of Illinois at Chicago</td></tr>
 <tr><td>Mike Stillman</td><td>Cornell</td></tr>
 <tr><td>Branden Stone</td><td>Adelphi University</td></tr>
-<tr><td>David Swinarski</td><td>Fordham University</td></tr>
+<tr><td>David Swinarski</td><td>Fordham University</td><td><a href="http://faculty.fordham.edu/dswinarski/"> http://faculty.fordham.edu/dswinarski/</a></td></tr>
 <tr><td><a href="https://math.boisestate.edu/~zteitler/">Zach Teitler</a></td><td>Boise State University</td></tr>
 <tr><td>Julio Urenda</td><td>New Mexico State University</td></tr>
 <tr><td>Jan Verschelde</td><td>University of Illinois at Chicago</td></tr>
