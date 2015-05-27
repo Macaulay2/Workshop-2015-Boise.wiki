@@ -8,6 +8,6 @@ Here are some references:
 * http://arxiv.org/abs/math/0411170 (discusses F-thresholds of polynomials, and their connection with Bernstein-Sato polynomials.)
 * http://arxiv.org/abs/math/0607660 (a good introduction to test ideals and jumping numbers in regular rings.) 
 * http://arxiv.org/abs/1104.2000 (a survey of test ideals.  This is a good place to find other references.)
-* Zhibek:  Can you add the reference for Donna Glassbrenner's paper?  I don't know of where to find this, other than her thesis.  
+*  D. Glassbrenner, Strong F-regularity in images of regular rings, Proceedings of the American Mathematical Society, 124 (1996) no. 2, 245-253. 
 
 The project proposed by Emily and Daniel requires a bit of background, and has no real references.  So, it may be tricky for the entire group to work on this.  That being said, there may be some other projects for people with less background, and we should definitely discuss this at the start of the workshop!
