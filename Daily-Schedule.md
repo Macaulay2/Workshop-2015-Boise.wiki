@@ -48,7 +48,7 @@
 <tr>
 <td>14:00-15:00</td>
 <td rowspan = 2>Projects</td>
-<td>Colloquium & Projects</td>
+<td><a href="DanColloquium">Colloquium</a> & Projects</td>
 <td>Presentations</td>
 <td>Presentations</td>
 </tr>
