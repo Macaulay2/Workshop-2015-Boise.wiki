@@ -18,7 +18,7 @@
 ### [[PHCpack|PHCpack]]
 * Nicolette Meshkat
 * Jeff Sommars
-* Jan Verschelde
+* [Jan Verschelde](http://www.math.uic.edu/~jan)
 
 ### [[Power Series|PowerSeries]]
 * Suprajo Das
