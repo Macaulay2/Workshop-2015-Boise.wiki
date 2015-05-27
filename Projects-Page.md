@@ -51,4 +51,4 @@
 ### [[Visualize|Visualize]]
 * Ata Firat Pir
 * Branden Stone
-* Bret Barwick
+* Brett Barwick
