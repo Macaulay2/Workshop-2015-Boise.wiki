@@ -48,7 +48,7 @@
 <tr>
 <td>14:00-15:00</td>
 <td rowspan = 2>Projects</td>
-<td>Colloquium</td>
+<td>Colloquium & Projects</td>
 <td>Presentations</td>
 <td>Presentations</td>
 </tr>
@@ -78,7 +78,7 @@
 <td></td>
 <td></td>
 <td></td>
-<td></td>
+<td>Banquet</td>
 <td></td>
 </tr>
 </table>
