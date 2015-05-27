@@ -9,7 +9,7 @@
 * Daniel Hernandez
 * Emily Witt
 
-### [[Inverse Systems|InverseSystems]]
+### [[Inverse Systems|Projects/InverseSystems]]
 * Hirotachi Abo
 * Roberto Barrera
 * Benjamin Reames
