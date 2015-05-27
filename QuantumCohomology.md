@@ -5,6 +5,14 @@ Some concrete tasks for our group at the workshop include:
 (2) implement quantum cohomology rings for type A in Macaulay2.  The SchurRings package could be a model for us.  
 Maybe not the fastest way is to use quantum Giambelli and quantum Pieri.
 
+Here is some "fake code" of what we would like our package to do:
+Example: compute s_{2}^4 in the quantum cohomology ring $QH^{*}Gr(2,5)$
+i1 : loadPackage("QuantumCohomology");
+i2 : R=quantumCohomologyRing(QQ,s,q,2,5);
+i3 : s_{2}^4
+o3 : 2*q*s_{3} + 3*q*s_{2,1}
+
+
 Some references on quantum cohomology and its applications to conformal blocks are 
 
 The original paper of Bertram might have all the info that we need: http://arxiv.org/pdf/alg-geom/9410024v2.pdf
