@@ -13,7 +13,7 @@
 <tr><td>Michael DiPasquale</td><td>UIUC</td></tr>
 <tr><td>Eliana Duarte</td><td>UIUC</td></tr>
 <tr><td>Nathan Fieldsteel</td><td>UIUC</td></tr>
-<tr><td>Dan Grayson</td><td>UIUC</td></tr>
+<tr><td><a href="http://dangrayson.com/">Dan Grayson</a></td><td>UIUC</td></tr>
 <tr><td>Nathan Grieve</td><td>McGill University</td></tr>
 <tr><td>Corey Harris</td><td>Florida State University</td></tr>
 <tr><td>Daniel Hernandez</td><td>University of Utah</td></tr>
