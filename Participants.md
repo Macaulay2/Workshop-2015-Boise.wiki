@@ -5,7 +5,7 @@
 <tr><td>Roberto Barrera</td><td>Texas A&M University</td></tr>
 <tr><td>Brett Barwick</td><td>University of South Carolina Upstate</td></tr>
 <tr><td>Erin Bela</td><td>University of Notre Dame</td></tr>
-<tr><td>Daniel Irving Bernstein</td><td>North Carolina State University</td></tr>
+<tr><td><a href="http://www4.ncsu.edu/~dibernst/">Daniel Irving Bernstein</td><td>North Carolina State University</td></tr>
 <tr><td>Nathan Bliss</td><td>University of Illinois at Chicago</td></tr>
 <tr><td><a href="http://math.wisc.edu/~djbruce/">David Bruce</a></td><td>University of Wisconsin</td></tr>
 <tr><td><a href="http://www.math.tamu.edu/directory/formalpg.php?user=tbrysiewicz">Taylor Brysiewicz</td><td>Texas A&M University</td></tr>
