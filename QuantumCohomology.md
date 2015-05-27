@@ -20,4 +20,4 @@ To Do:
 1) In ConformalBlocks package check that the total weight is in the root lattice before doing any computations
 
 
-2) Fix coefficients in SchurRings 
+2) Fix coefficients in SchurRings [[SchurRings 1.1 Example | SchurRings1.1coeff]]
