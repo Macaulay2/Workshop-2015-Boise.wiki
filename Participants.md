@@ -20,7 +20,7 @@
 <tr><td><a href="http://www.math.ku.edu/~b101h187/">Brent Holmes</a></td><td>University of Kansas</td></tr>
 <tr><td>Svenja Huntemann</td><td>Dalhousie University</td></tr>
 <tr><td>Zhibek Kadyrsizova</td><td>University of Michigan</td></tr>
-<tr><td>Anna Kazanova</td><td>University of Georgia</td></tr>
+<tr><td><a href="https://sites.google.com/site/annakazanova/">Anna Kazanova</td><td>University of Georgia</td></tr>
 <tr><td>Robert Krone</td><td>Georgia Tech</td></tr>
 <tr><td>Cesar Lozano Huerta</td><td>Harvard University, UNAM</td></tr>
 <tr><td>Nicolette Meshkat</td><td>North Carolina State University</td></tr>
