@@ -12,3 +12,9 @@ The original paper of Bertram might have all the info that we need: http://arxiv
 This paper of Andres Buch contains simpler proofs of the original formulas of Bertram, http://home.math.au.dk/abuch/papers/qschub.pdf
 
 The numbers that we would want to compute is given in section 3.2 of the paper by Belkale, Gibney and Mukhopadhyay: http://arxiv.org/pdf/1308.4906v4.pdf
+
+
+
+To Do:
+
+1) in ConformalBlocks package check that the total weight is in the root lattice before doing any computations
