@@ -6,11 +6,18 @@ Some concrete tasks for our group at the workshop include:
 Maybe not the fastest way is to use quantum Giambelli and quantum Pieri.
 
 Here is some "fake code" of what we would like our package to do:
+
 Example: compute s_{2}^4 in the quantum cohomology ring $QH^{*}Gr(2,5)$
-i1 : loadPackage("QuantumCohomology");
-i2 : R=quantumCohomologyRing(QQ,s,q,2,5);
-i3 : s_{2}^4
-o3 : 2*q*s_{3} + 3*q*s_{2,1}
+
+    i1 : loadPackage("QuantumCohomology");
+    i2 : R=quantumCohomologyRing(QQ,s,q,2,5);
+    i3 : s_{2}^4
+    o3 : 2*q*s_{3} + 3*q*s_{2,1}
+
+Example: Giambelli for s_{3,2} in $QH^{*}Gr(4,9)$
+    i4 : R=quantumCohomologyRing(QQ,s,q,4,9);
+    i5 : s_{1}*s_{4} - s_{2}*s_{3} + s_{3,2}
+    o5 : 0 
 
 
 Some references on quantum cohomology and its applications to conformal blocks are 
@@ -40,7 +47,6 @@ Thanks Mike!
 To Do:
 
 1) In ConformalBlocks package check that the total weight is in the root lattice before doing any computations
-
 
 
 
