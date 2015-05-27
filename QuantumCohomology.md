@@ -13,11 +13,27 @@ This paper of Anders Buch contains simpler proofs of the original formulas of Be
 
 The numbers that we would want to compute is given in section 3.2 of the paper by Belkale, Gibney and Mukhopadhyay: http://arxiv.org/pdf/1308.4906v4.pdf
 
+Done: 
 
+1) Fix coefficient() in SchurRings.  It worked in SchurRings version 0.2 but doesn't work in SchurRings version 1.1.
+
+ [[SchurRings 0.2 Example | SchurRings0.2coeff]]
+ [[SchurRings 1.1 Example | SchurRings1.1coeff]]
+
+Solution: Mike Stillman wrote the following function for us
+
+getCoefficient = (s, f) ->  (
+    tms := select(listForm f, x -> x#0 == s);
+    if #tms == 0 then 0_(coefficientRing ring f)
+    else tms#0#1)
+
+Thanks Mike!
 
 To Do:
 
 1) In ConformalBlocks package check that the total weight is in the root lattice before doing any computations
 
 
-2) Fix coefficients in SchurRings [[SchurRings 1.1 Example | SchurRings1.1coeff]]
+
+
+
