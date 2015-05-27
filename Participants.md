@@ -33,7 +33,7 @@
 <tr><td><a href="http://faculty.fordham.edu/dswinarski/">Dave Swinarski</a></td><td>Fordham University</td></tr>
 <tr><td><a href="https://math.boisestate.edu/~zteitler/">Zach Teitler</a></td><td>Boise State University</td></tr>
 <tr><td>Julio Urenda</td><td>New Mexico State University</td></tr>
-<tr><td>Jan Verschelde</td><td>University of Illinois at Chicago</td></tr>
+<tr><td><a href="http://www.math.uic.edu/~jan/">Jan Verschelde</td><td>University of Illinois at Chicago</td></tr>
 <tr><td>Robert Walker</td><td>University of Michigan at Ann Arbor</td></tr>
 <tr><td>Gwyneth Whieldon</td><td>Hood College</td></tr>
 <tr><td>Robert Williams</td><td>Texas A&M University</td></tr>
