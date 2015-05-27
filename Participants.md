@@ -7,7 +7,7 @@
 <tr><td>Erin Bela</td><td>University of Notre Dame</td></tr>
 <tr><td>Daniel Irving Bernstein</td><td>North Carolina State University</td></tr>
 <tr><td>Nathan Bliss</td><td>University of Illinois at Chicago</td></tr>
-<tr><td>David Bruce</td><td>University of Wisconsin</td></tr>
+<tr><td><a href="http://math.wisc.edu/~djbruce/">David Bruce</a></td><td>University of Wisconsin</td></tr>
 <tr><td><a href="http://www.math.tamu.edu/directory/formalpg.php?user=tbrysiewicz">Taylor Brysiewicz</td><td>Texas A&M University</td></tr>
 <tr><td>Suprajo Das</td><td>University of Missouri</td></tr>
 <tr><td><a href="http://math.illinois.edu/~dipasqu1/">Michael DiPasquale</a></td><td>UIUC</td></tr>
