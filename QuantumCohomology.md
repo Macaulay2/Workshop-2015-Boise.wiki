@@ -17,4 +17,4 @@ The numbers that we would want to compute is given in section 3.2 of the paper b
 
 To Do:
 
-1) in ConformalBlocks package check that the total weight is in the root lattice before doing any computations
+1) In ConformalBlocks package check that the total weight is in the root lattice before doing any computations
