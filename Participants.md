@@ -17,7 +17,7 @@
 <tr><td>Nathan Grieve</td><td>McGill University</td></tr>
 <tr><td>Corey Harris</td><td>Florida State University</td></tr>
 <tr><td><a href="http://www.math.utah.edu/~dhernan/">Daniel Hernandez</a></td><td>University of Utah</td></tr>
-<tr><td>Brent Holmes</td><td>University of Kansas</td></tr>
+<tr><td><a href="http://www.math.ku.edu/~b101h187/">Brent Holmes</a></td><td>University of Kansas</td></tr>
 <tr><td>Svenja Huntemann</td><td>Dalhousie University</td></tr>
 <tr><td>Zhibek Kadyrsizova</td><td>University of Michigan</td></tr>
 <tr><td>Anna Kazanova</td><td>University of Georgia</td></tr>
