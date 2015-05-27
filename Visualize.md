@@ -2,7 +2,7 @@ The actual package is located in the following repo
 
 https://github.com/b-stone/Visualize-M2
 
-# Synopsis
+#### Synopsis
 
 We would like to use various JavaScript libraries to visualize algebraic objects. For example, monomial ideals in two or three variables can be visualized on an integer lattice. With the Visualize.m2 package, a user can give M2 a monomial ideal and an interactive image of the lower boundary of the exponent set will be displayed in the default browser. We have also implemented this for graphs.
 
@@ -10,9 +10,9 @@ We would like to use various JavaScript libraries to visualize algebraic objects
 * Ideal: http://math.bard.edu/bstone/visideal/
 * Graph: http://math.bard.edu/bstone/visgraph/
 
-# Goals
+#### Goals
 
-2. Modify visIdeal (Branden)
+2. Modify visIdeal for 3D
 2. get 2D ideal working (done)
 2. have detect 2D vs 3D pass error if not (done)
 2. edit scaling of output (done)
@@ -36,14 +36,15 @@ User inputs a graph G into M2;
 an interactive image is produced in the browser;
 the user adds vertices to edges to create a subdivision H of the graph G;
 this new graph H is then sent to M2 where the user can run further computations.
-With all visualized objects, we would like to create as many useful interactions as possible. For instance with the interactive graph we would like the following abilities:
+2. With all visualized objects, we would like to create as many useful interactions as possible. For instance with the interactive graph we would like the following abilities:
 deleting edges and vertices;
 contracting edges;
 adding edges and vertices;
 ability to zoom into a section of a graph;
 
-D3 Tutorials:  
-[AlignedLeft D3 Tutorial](http://alignedleft.com/tutorials/d3)  
-[Example of Charge in Force Layout](http://bl.ocks.org/sathomas/1ca23ee9588580d768aa)  
-[D3 Force Layout Internals](https://www.airpair.com/javascript/posts/d3-force-layout-internals)  
-[Big List of D3 Examples](http://christopheviau.com/d3list/)
+#### D3 Tutorials  
+
+* [AlignedLeft D3 Tutorial](http://alignedleft.com/tutorials/d3)  
+* [Example of Charge in Force Layout](http://bl.ocks.org/sathomas/1ca23ee9588580d768aa)  
+* [D3 Force Layout Internals](https://www.airpair.com/javascript/posts/d3-force-layout-internals)  
+* [Big List of D3 Examples](http://christopheviau.com/d3list/)
