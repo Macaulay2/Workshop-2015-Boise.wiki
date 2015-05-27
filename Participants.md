@@ -27,7 +27,7 @@
 <tr><td><a href="http://www.math.tamu.edu/~atafirat/">Ata Firat Pir</td><td>Texas A&M University</td></tr>
 <tr><td>Jeff Poskin</td><td>University of Wisconsin</td></tr>
 <tr><td>Benjamin Reames</td><td>Auburn University</td></tr>
-<tr><td>Jeff Sommars</td><td> University of Illinois at Chicago</td></tr>
+<tr><td><a href="http://homepages.math.uic.edu/~sommars/">Jeff Sommars</td><td> University of Illinois at Chicago</td></tr>
 <tr><td>Mike Stillman</td><td>Cornell</td></tr>
 <tr><td>Branden Stone</td><td>Adelphi University</td></tr>
 <tr><td><a href="http://faculty.fordham.edu/dswinarski/">Dave Swinarski</a></td><td>Fordham University</td></tr>
