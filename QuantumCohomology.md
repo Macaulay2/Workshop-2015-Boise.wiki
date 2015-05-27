@@ -51,5 +51,11 @@ To Do:
 
 1) In ConformalBlocks package check that the total weight is in the root lattice before doing any computations
 
+Progress at end of May 27:
+
+We spent a long time talking to Mike Stillman.  We discussed several options for implementing quantum cohomology rings.  Our favorite option is to implement a new kind of ring at top level, somewhat like what was done in the NCAlgebra package.  At the end of the afternoon we began modifying a copy of NCAlgebra.m2.  
+
+We also worked on interfacing with Anders Buch's Maple program.  At present we can send a string of Maple code from Macaulay2 to Maple and get the Maple output as a string.  Up next: parse this string.  
+
 
 
