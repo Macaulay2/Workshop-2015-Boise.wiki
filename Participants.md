@@ -37,7 +37,7 @@
 <tr><td>Robert Walker</td><td>University of Michigan at Ann Arbor</td></tr>
 <tr><td>Gwyneth Whieldon</td><td>Hood College</td></tr>
 <tr><td>Robert Williams</td><td>Texas A&M University</td></tr>
-<tr><td><a href="http://www.math.utah.edu/~emwitt/">Emily Witt</a></td><td>University of Utah</td></tr>
+<tr><td><a href="http://www.math.utah.edu/~witt/">Emily Witt</a></td><td>University of Utah</td></tr>
 </table>
 
 Map of [participant locations](http://www.zeemaps.com/view?group=1442275&x=-98.616070&y=36.331911&z=14).
