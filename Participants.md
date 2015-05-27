@@ -16,7 +16,7 @@
 <tr><td><a href="http://dangrayson.com/">Dan Grayson</a></td><td>UIUC</td></tr>
 <tr><td>Nathan Grieve</td><td>McGill University</td></tr>
 <tr><td>Corey Harris</td><td>Florida State University</td></tr>
-<tr><td>Daniel Hernandez</td><td>University of Utah</td></tr>
+<tr><td><a href="http://www.math.utah.edu/~dhernan/">Daniel Hernandez</a></td><td>University of Utah</td></tr>
 <tr><td>Brent Holmes</td><td>University of Kansas</td></tr>
 <tr><td>Svenja Huntemann</td><td>Dalhousie University</td></tr>
 <tr><td>Zhibek Kadyrsizova</td><td>University of Michigan</td></tr>
