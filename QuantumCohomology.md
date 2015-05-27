@@ -15,6 +15,7 @@ Example: compute s_{2}^4 in the quantum cohomology ring $QH^{*}Gr(2,5)$
     o3 : 2*q*s_{3} + 3*q*s_{2,1}
 
 Example: Giambelli for s_{3,2} in $QH^{*}Gr(4,9)$
+
     i4 : R=quantumCohomologyRing(QQ,s,q,4,9);
     i5 : s_{1}*s_{4} - s_{2}*s_{3} + s_{3,2}
     o5 : 0 
