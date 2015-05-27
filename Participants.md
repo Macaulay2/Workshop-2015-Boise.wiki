@@ -10,7 +10,7 @@
 <tr><td>David Bruce</td><td>University of Wisconsin</td></tr>
 <tr><td>Taylor Brysiewicz</td><td>Texas A&M University</td></tr>
 <tr><td>Suprajo Das</td><td>University of Missouri</td></tr>
-<tr><td>Michael DiPasquale</td><td>UIUC</td></tr>
+<tr><td><a href="http://math.illinois.edu/~dipasqu1/">Michael DiPasquale</a></td><td>UIUC</td></tr>
 <tr><td>Eliana Duarte</td><td>UIUC</td></tr>
 <tr><td>Nathan Fieldsteel</td><td>UIUC</td></tr>
 <tr><td><a href="http://dangrayson.com/">Dan Grayson</a></td><td>UIUC</td></tr>
