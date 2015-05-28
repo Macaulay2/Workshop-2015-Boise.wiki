@@ -20,7 +20,7 @@
 <tr>
 <td>8:30-9:30</td>
 <td>Intro to the workshop</td>
-<td>Presentations</td>
+<td>Projects</td>
 <td>Ask Dan & Mike</td>
 <td>Presentations</td>
 </tr>
