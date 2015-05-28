@@ -81,7 +81,13 @@ I haven't looked at this yet but there is some existing code thanks to Alexei Ko
 INPUT: A graph G whose edges are labelled by ideals of a ring R (say a domain).
 OUTPUT: The ring of generalized splines on G (or a matrix whose kernel is this ring)
 
-NOTES:  This should be quite straightforward.
+NOTES:  Julianna Tymoczko would like to see the following things implemented over Z and Z/mZ:
+1. Input of any graph accepted (user-ordered input ok)
+2. Find "flow-up" splines with minimal leading entries
+3. Allow user to input rings of polynomials over Z and Z/mZ
+4. Compute multiplication table of basis found by M2
+5. Allow user to input a basis and have M2 compute multiplication table (if flow-up basis is known, will allow upper-triangular calculation)
+6.  Wish list: Computation of intersection homology per Braden-MacPherson.
 
 **Task 7: Super-Smoothness (Medium Priority)**
 
@@ -102,7 +108,7 @@ NOTES:  I have some bad brute-force ideas of how to do this.
 INPUT:  Same as Task 6
 OUTPUT:  A basis for generalized splines with nice properties (like a flow-up basis)
 
-NOTES:  I have no idea how to do this.
+NOTES:  See Task 6
 
 **Task 10: More general subdivisions (Low priority)**
 
