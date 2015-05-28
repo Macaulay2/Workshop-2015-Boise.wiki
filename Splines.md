@@ -82,6 +82,7 @@ INPUT: A graph G whose edges are labelled by ideals of a ring R (say a domain).
 OUTPUT: The ring of generalized splines on G (or a matrix whose kernel is this ring)
 
 NOTES:  Julianna Tymoczko would like to see the following things implemented over Z and Z/mZ:
+
 1. Input of any graph accepted (user-ordered input ok)
 2. Find "flow-up" splines with minimal leading entries
 3. Allow user to input rings of polynomials over Z and Z/mZ
