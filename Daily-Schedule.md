@@ -32,11 +32,18 @@
 <td>Break</td>
 </tr>
 <tr>
-<td>10:00-12:00</td>
+<td>10:00-11:00</td>
 <td>Projects</td>
 <td>Projects</td>
 <td>Projects</td>
 <td>Projects</td>
+</tr>
+<tr>
+<td>11:00-12:00</td>
+<td>Projects</td>
+<td>Projects</td>
+<td>Projects</td>
+<td>Presentations</td>
 </tr>
 <tr>
 <td>12:00-14:00</td>
@@ -85,7 +92,18 @@
 
 ## Presentation Speakers
 
-TBA
+* Friday 2PM-3PM
+    * Tensors
+    * PHCpack
+    * ?
+* Saturday 11AM-12PM
+    * ?
+    * ?
+    * ?
+* Saturday 2PM-3PM
+    * ?
+    * ?
+    * ?
 
 ## Location
 
