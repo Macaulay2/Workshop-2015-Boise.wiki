@@ -47,6 +47,10 @@ Solution: Mike Stillman wrote the following function for us
 
 Thanks Mike! :)
 
+2) We implemented a ring-free quantum Pieri (both sums) in PieriSums.m2 and checked a few complicated examples against Anders Buch's Maple program.  They worked!
+
+
+
 To Do:
 
 1) In ConformalBlocks package check that the total weight is in the root lattice before doing any computations
@@ -57,5 +61,8 @@ We spent a long time talking to Mike Stillman.  We discussed several options for
 
 We also worked on interfacing with Anders Buch's Maple program.  At present we can send a string of Maple code from Macaulay2 to Maple and get the Maple output as a string.  Up next: parse this string.  
 
+Progress at end of May 28:
 
+We implemented the quantum Pieri rule, both sums.  First we tried using the Polyhedra package to enumerate the diagrams we needed in the first sum.  Enumerating them was fast but creating the polytope was slow.  Thus we wrote our own recursive functions instead.  
 
+At the end of the day we started writing a "ring-free" Giambelli function (not complete yet) and studied how QCAlgebra implements multiplication.  We're now trying to set it up so that we can easily construct the small quantum cohomology.  
