@@ -18,7 +18,7 @@
 ### [[PHCpack|PHCpack]]
 * [Taylor Brysiewicz](http://www.math.tamu.edu/directory/formalpg.php?user=tbrysiewicz)
 * Nicolette Meshkat
-* Jeff Sommars
+* [Jeff Sommars](http://homepages.math.uic.edu/~sommars/)
 * [Jan Verschelde](http://www.math.uic.edu/~jan)
 
 ### [[Power Series|PowerSeries]]
