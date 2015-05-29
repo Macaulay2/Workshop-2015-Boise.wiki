@@ -44,10 +44,10 @@ ability to zoom into a section of a graph;
 
 #### Accomplishments
 
-### Wed, 27 May
+##### Wed, 27 May
 * Wrote visPoset template.
 
-### Thur, 28 May
+##### Thur, 28 May
 * Wrote the Macaulay2 method to visualize a poset using the visPoset template.
 * Added FixExtremeElements option for visPoset method to arrange elements in the poset such that the minimal and maximal elements are in the same level. 
 * Wrote visSimplicialComplex2D template.
@@ -56,7 +56,7 @@ ability to zoom into a section of a graph;
 * Worked on using ports to allow Macaulay 2 to communicate with a browser window.
 * Worked on commenting visGraph2d.js.
 
-### Fri, 29 May
+##### Fri, 29 May
 * Wrote Macaulay2 method to export a 3 dimensional simplicial complex. (still need to write a template)
 * Wrote Export to TikZ function for visGraph.
  
