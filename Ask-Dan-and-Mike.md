@@ -90,7 +90,8 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
 
 > Question 10: If I have a function that takes a ring and ring elements as inputs, how can I check inclusion/equality of rings/ring elements?
 
-* Answer: This is something where there are tricky things going on with rings in the background. For example:
+    * Answer: This is something where there are tricky things going on with rings in the background. For example:
+
 ---
     i1 : QQ[x] == QQ[x]
     stdio:5:7:(3): error: no method for binary operator == applied to objects:
