@@ -67,10 +67,23 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
     f = x -> x^3
 ---
 
-If you are making a method, however, you need to specify what the inputs are:
+* If you are making a method, however, you need to specify what the inputs are:
+
 ---
     g = method()
     g String := x-> x |"+1234"
     g ZZ := x-> x + 1234
 ---
-This is (in a sense) a self-documenting way to create functions that will be part of a package.
+
+* This is (in a sense) a self-documenting way to create functions that will be part of a package.
+
+> Question 9: When you are applying a function to a list and want to calculate the "inverse image" of the function (e.g. the set of inputs to the function that map to a particular value), what's an efficient way to do that?
+
+* Answer: One way is to use "partition":
+
+---
+    i1: L = {1,2,4,6,15,3}
+    i2: partition(x -> even x,L)
+    o2 = HashTable{false => {1, 15, 3}}
+               true => {2, 4, 6}
+---
