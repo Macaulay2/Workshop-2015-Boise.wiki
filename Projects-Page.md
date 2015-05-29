@@ -12,6 +12,7 @@
 ### [[Inverse Systems|InverseSystems]]
 * Hirotachi Abo
 * Roberto Barrera
+* Robert Krone
 * Benjamin Reames
 * [Zach Teitler](https://math.boisestate.edu/~zteitler/)
 
