@@ -1,0 +1,1 @@
+The group project for toric varieties can be found [here](https://github.com/Macaulay2/Workshop-2015-Boise/tree/master/ToricVarieties)
