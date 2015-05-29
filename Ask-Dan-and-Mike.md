@@ -19,9 +19,15 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
 * Answer: Yes, you can pass at most four arguments. To add additional optional arguments, use code such as:
 
     foo = method( Options => {Limit=>4} )
+
     foo(InputType,...,InputType) := Output => opts -> (
+
     if opts.Limit === 4 then (
+
     )
+
     if opts.Limit =!= 4 then (
+
     )
+
     )
