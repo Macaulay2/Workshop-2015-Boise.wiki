@@ -35,13 +35,13 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
 * Answer: No, not exactly. You can however add a new directory to your path. To see what your path is, type:
 
 ---
-path
+    path
 ---
 
    And to add a new directory to your path, use code:
 
 ---
-path = append(path,"/User/YourDirectory/foo")
+    path = append(path,"/User/YourDirectory/foo")
 ---
 
 
