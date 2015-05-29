@@ -90,7 +90,7 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
 
 > Question 10: If I have a function that takes a ring and ring elements as inputs, how can I check inclusion/equality of rings/ring elements?
 
-    * Answer: This is something where there are tricky things going on with rings in the background. For example:
+* Answer: This is something where there are tricky things going on with rings in the background. For example:
 
 ---
     i1 : QQ[x] == QQ[x]
@@ -109,13 +109,16 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
 > Question 11: If I have a binary operator that is associative, is there a way to apply this to lists (e.g. if I have more than two inputs)?
 
 * Answer: Yes, use the command "fold", e.g
+
 ---
     i1 : L = {1,2,3,4}
     i2 : fold(times,L)
     o2 = 24
 ---
 > Question 12: How do a find a smallest subring that contains a given ideal?
+
 * Answer: Use "support", e.g.
+
 ---
     i1 : R = QQ[a_1..a_10]
     o1 = R
@@ -134,7 +137,9 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
     o4 : PolynomialRing
 ---
 > Question 13: How can I recover the variables that are created by functions, e.g. HilbertSeries, etc.?
+
 * Answer: Use commands such as "peek" or "numerator"/"denominator" coupled with "ring", e.g.
+
 ---
     i1 : R = QQ[x,y]
     i2 : I = ideal(x^3,x*y^2)
@@ -148,8 +153,26 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
     o4 = ZZ[T]
     o4 : PolynomialRing
 ---
+
 * Be careful when you're setting or using polynomial rings inside your package, and avoid commands such as "use R" for your ring (as that's going to globally set which ring Macaulay2 is using.) Assigning a global variable as the name of your ring is bad too -- polluting the global name space, etc.
 
    You can see what your current private dictionary is using the command "dictionaryPath".
 
-> Question 14: 
+> Question 14: Can you locally define a function inside another function? What about making that function available after the function finishes running?
+
+* Answer: Yes, and you can have it output functions. If you want to have the function available afterwards though, you should probably consider having it as a method. Check out Frank's NCAlgebras multiplication method for examples of this.
+
+    If you find something that's wrong/off/undocumented, etc., you should (if possible) fix it and submit a pull request.
+
+> Question 15: How do I submit a pull request?
+
+* Answer: Add your package/code to your trunk, and make a separate branch with your development update.
+
+---
+   git stash save
+   git pull demonstrate-pull-request
+   git status
+   git add DanPackage.m2
+   git commit
+   git push dan-ssh demonstrate-pull-request
+---
