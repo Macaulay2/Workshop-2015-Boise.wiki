@@ -169,10 +169,10 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
 * Answer: Add your package/code to your trunk, and make a separate branch with your development update.
 
 ---
-   git stash save
-   git pull demonstrate-pull-request
-   git status
-   git add DanPackage.m2
-   git commit
-   git push dan-ssh demonstrate-pull-request
+    git stash save
+    git pull demonstrate-pull-request
+    git status
+    git add DanPackage.m2
+    git commit
+    git push dan-ssh demonstrate-pull-request
 ---
