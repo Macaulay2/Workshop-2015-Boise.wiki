@@ -87,3 +87,68 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
     o2 = HashTable{false => {1, 15, 3}}
                true => {2, 4, 6}
 ---
+
+> Question 10: If I have a function that takes a ring and ring elements as inputs, how can I check inclusion/equality of rings/ring elements?
+
+* Answer: This is something where there are tricky things going on with rings in the background. For example:
+---
+    i1 : QQ[x] == QQ[x]
+    stdio:5:7:(3): error: no method for binary operator == applied to objects:
+    --            QQ[x] (of class PolynomialRing)
+    --     ==     QQ[x] (of class PolynomialRing)
+    i2 : QQ[x] === QQ[x]
+    o2 = false
+    i3 : 4.5
+    o3 = RR (of precision 53)
+    i4 : ring oo
+    o4 = RR_(53)
+    i5 : instance(4.5, ring 4.5)
+    o5 = false
+---
+> Question 11: If I have a binary operator that is associative, is there a way to apply this to lists (e.g. if I have more than two inputs)?
+
+* Answer: Yes, use the command "fold", e.g
+---
+    i1 : L = {1,2,3,4}
+    i2 : fold(times,L)
+    o2 = 24
+---
+> Question 12: How do a find a smallest subring that contains a given ideal?
+* Answer: Use "support", e.g.
+---
+    i1 : R = QQ[a_1..a_10]
+    o1 = R
+    o1 : PolynomialRing
+    i2 : I = ideal(a_1,a_2,a_3+a_4,a_9^6)
+                                  6
+    o2 = ideal (a , a , a  + a , a )
+                 1   2   3    4   9
+    o2 : Ideal of R
+    i3 : support I
+    o3 = {a , a , a , a , a }
+           1   2   3   4   9
+    o3 : List
+    i4 : S = QQ[support I]
+    o4 = S
+    o4 : PolynomialRing
+---
+> Question 13: How can I recover the variables that are created by functions, e.g. HilbertSeries, etc.?
+* Answer: Use commands such as "peek" or "numerator"/"denominator" coupled with "ring", e.g.
+---
+    i1 : R = QQ[x,y]
+    i2 : I = ideal(x^3,x*y^2)
+    i3 : H = hilbertSeries(I)
+                3    5
+          1 - 2T  + T
+    o3 = ------------
+                   2
+            (1 - T)
+    i4 : gens ring numerator H
+    o4 = ZZ[T]
+    o4 : PolynomialRing
+---
+* Be careful when you're setting or using polynomial rings inside your package, and avoid commands such as "use R" for your ring (as that's going to globally set which ring Macaulay2 is using.) Assigning a global variable as the name of your ring is bad too -- polluting the global name space, etc.
+
+   You can see what your current private dictionary is using the command "dictionaryPath".
+
+> Question 14: 
