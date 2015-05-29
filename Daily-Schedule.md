@@ -98,7 +98,7 @@
     * PosChar
 * Saturday 11AM-12PM
     * Splines
-    * ?
+    * Toric Varieties
     * ?
 * Saturday 2PM-3PM
     * ?
