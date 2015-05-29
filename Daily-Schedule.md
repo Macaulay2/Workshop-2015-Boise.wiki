@@ -97,7 +97,7 @@
     * PHCpack
     * PosChar
 * Saturday 11AM-12PM
-    * ?
+    * Splines
     * ?
     * ?
 * Saturday 2PM-3PM
