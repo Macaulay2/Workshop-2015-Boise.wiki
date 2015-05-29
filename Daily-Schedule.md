@@ -99,7 +99,7 @@
 * Saturday 11AM-12PM
     * Splines
     * Toric Varieties
-    * ?
+    * Visualize
 * Saturday 2PM-3PM
     * ?
     * ?
