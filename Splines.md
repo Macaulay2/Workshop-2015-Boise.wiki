@@ -63,7 +63,7 @@ OUTPUT: Matrix whose kernel is (non-canonically isomorphic to) the module of spl
 
 NOTES: This matrix is in some sense dual to the spline matrix, and often smaller (so easier to deal with).
 
-**Task 4: Schenck-Sillman Homology presentation (Medium Priority)**
+**Task 4: Schenck-Stillman Homology presentation (Medium Priority)**
 
 INPUT: Same as for spline matrix, except this should be a two dimensional complex
 OUTPUT: The presentation (see Schenck-Stillman paper above) for H_0(J)
