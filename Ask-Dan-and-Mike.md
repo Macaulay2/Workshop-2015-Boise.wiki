@@ -18,18 +18,14 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
 
 * Answer: Yes, you can pass at most four arguments. To add additional optional arguments, use code such as:
 
+---
     foo = method( Options => {Limit=>4} )
-
     foo(InputType,...,InputType) := Output => opts -> (
-
     if opts.Limit === 4 then (
-
     )
+    if opts.Limit =!= 4 then (
+    )
+    )
+---
 
 * Remark: If there's something you run into in Macaulay2 that you think is a bug/feature/problem, make an issue of it on GitHub! It's more likely that you'll receive a response/update there than if you just e-mail Mike or Dan and hope they remember.
-
-    if opts.Limit =!= 4 then (
-
-    )
-
-    )
