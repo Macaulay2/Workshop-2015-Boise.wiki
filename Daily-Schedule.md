@@ -95,7 +95,7 @@
 * Friday 2PM-3PM
     * Tensors
     * PHCpack
-    * ?
+    * PosChar
 * Saturday 11AM-12PM
     * ?
     * ?
