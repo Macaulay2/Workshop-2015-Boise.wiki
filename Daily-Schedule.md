@@ -107,7 +107,7 @@
 
 ## Location
 
-Wednesday, Thursday, and Friday activities will be in the Imagination Lab in the Micron Business & Economics Building (MBEB). Saturday activities will be in the Multipurpose Classroom Building (MPCB), room 211, 207, and 210.
+Wednesday, Thursday, and Friday activities will be in the Imagination Lab in the Micron Business & Economics Building (MBEB). <strike>Saturday activities will be in the Multipurpose Classroom Building (MPCB), room 211, 207, and 210.</strike> **Saturday activities will be in the Imagination Lab in the Micron Business & Economics Building (MBEB) (the same room as the other days of the workshop).**
 
 * [Printable campus map](https://web.boisestate.edu/campusmap/Content/PrintableMaps/BSU_Campus_Map.pdf)
 * [Interactive campus map](https://web.boisestate.edu/campusmap)
