@@ -16,6 +16,7 @@
 * [Zach Teitler](https://math.boisestate.edu/~zteitler/)
 
 ### [[PHCpack|PHCpack]]
+* [Taylor Brysiewicz](http://www.math.tamu.edu/directory/formalpg.php?user=tbrysiewicz)
 * Nicolette Meshkat
 * Jeff Sommars
 * [Jan Verschelde](http://www.math.uic.edu/~jan)
