@@ -28,4 +28,4 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
     )
 ---
 
-* Remark: If there's something you run into in Macaulay2 that you think is a bug/feature/problem, make an issue of it on GitHub! It's more likely that you'll receive a response/update there than if you just e-mail Mike or Dan and hope they remember. Go to the [Issues](https://github.com/Macaulay2/M2/issues) page on the main Macaulay2 branch on GitHub to add details.
+* Remark: If there's something you run into in Macaulay2 that you think is a bug/feature/problem, make an issue of it on GitHub! It's more likely that you'll receive a response/update there than if you just e-mail Mike or Dan and hope they remember. Go to the [Issues](https://github.com/Macaulay2/M2/issues) page on the main Macaulay2 branch on GitHub to add details. Be sure to include your actual code (put it between a pair of markups "---" at the beginning and ending of your code.)
