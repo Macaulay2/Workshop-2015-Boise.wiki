@@ -7,6 +7,7 @@
 * Erin Bela
 * David Bruce
 * Daniel Hernandez
+* Zhibek Kadyrsizova
 * Emily Witt
 
 ### [[Inverse Systems|InverseSystems]]
@@ -46,7 +47,6 @@
 * Robert Walker
 
 ### [[Versal Deformations|VersalDeformations]]
-* Zhibek Kadyrsizova
 * Cesar Lozano Huerta
 * Julio Urenda
 
