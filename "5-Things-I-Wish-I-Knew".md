@@ -14,3 +14,6 @@
         `-- lines you want to run`
 
     2. To make a list of repeated terms do something like `toList (4:'e')` which gives `('e','e','e','e')`
+
+* From Robert Williams
+    1. .. can be used for more than making a simple sequence. It can also make a rectangluar block of sequences between two lists. e.g. {0,0}..{1,1} outputs ({0,0}, {0,1}, {1,0}, {1,1})
