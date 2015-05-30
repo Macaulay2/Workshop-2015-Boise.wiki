@@ -17,7 +17,7 @@
 * Benjamin Reames
 * [Zach Teitler](https://math.boisestate.edu/~zteitler/)
 
-The goal of this project is to increase the functionality of the package ``Tensors,” which was created by Andrew Critch and Claudiu Raicu. During the  workshop at Boise State University, we added 9 new features to this package including eigenvectors of tensors. 
+The goal of this project is to increase the functionality of the package "Tensors," which was created by Andrew Critch and Claudiu Raicu. During the  workshop at Boise State University, we added 9 new features to this package including eigenvectors of tensors. 
 
 ### [[PHCpack|PHCpack]]
 * [Taylor Brysiewicz](http://www.math.tamu.edu/directory/formalpg.php?user=tbrysiewicz)
