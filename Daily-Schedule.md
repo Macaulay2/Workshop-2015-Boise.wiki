@@ -71,7 +71,7 @@
 <td>Break</td>
 <td>Break</td>
 <td>Break</td>
-<td>Future of M2</td>
+<td>Break</td>
 </tr>
 <tr>
 <td>16:45-18:00</td>
