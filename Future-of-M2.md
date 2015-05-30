@@ -71,4 +71,10 @@ On that note, after you have documentation and tests for your package -- even if
 
 That's a good idea! Currently Macaulay2's logo (as such) is the picture of the planets all lined up. If anyone is artistic, let me know.
 
-> Question: 
+> Question: Are there any drastic changes coming to Macaulay2 down the road to be aware of?
+
+One of the big ones is the potential future change in leadership (15+ years down the road). Another possible upcoming thing would be a "Guide to Macaulay2 Packages" that grouped submitted packages by type as an introduction to the system. There might also be "version hell" problems down the road, but that's a byproduct of more
+
+> Question: Is there a way to have Macaulay2 output TeX code?
+
+Yes. Try using the command "tex" in front of a command to see what the default way of converting the output to TeX is. Some packages have specific "convert to TeX" methods build in (e.g. Posets and Graphs), but it varies by package. You might also consider trying to run Macaulay2 in [GNU TeXmacs](http://www.texmacs.org/tmweb/home/welcome.en.html).
