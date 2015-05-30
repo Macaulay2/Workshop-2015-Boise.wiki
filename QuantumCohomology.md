@@ -1,3 +1,5 @@
+## Introduction
+
 At least in type A, Belkale, Korff, Stroppel, and others have established a connection between the structure constants of quantum cohomology and fusion rules (which have applications to the rank of conformal blocks).  Recent work of Gibney and Kazanova suggests that in some instances, algorithms in quantum cohomology might perform substantially better than the Kac-Walton algorithm currently used in Swinarski's LieTypes package.  
 
 Some concrete tasks for our group at the workshop include:
@@ -21,6 +23,7 @@ Example: Giambelli for s_{3,2} in $QH^{*}Gr(4,9)$
     i5 : s_{1}*s_{4} - s_{2}*s_{3} + s_{3,2}
     o5 : 0 
 
+## References
 
 Some references on quantum cohomology and its applications to conformal blocks are 
 
@@ -30,7 +33,7 @@ This paper of Anders Buch contains simpler proofs of the original formulas of Be
 
 The numbers that we would want to compute is given in section 3.2 of the paper by Belkale, Gibney and Mukhopadhyay: http://arxiv.org/pdf/1308.4906v4.pdf
 
-Done: 
+## Tasks accomplished
 
 1) Fix coefficient() in SchurRings.  It worked in SchurRings version 0.2 but doesn't work in SchurRings version 1.1.
 
@@ -51,7 +54,7 @@ Thanks Mike! :)
 
 3) We implemented a ring-free quantum Giambelli in RingfreeGiambelli.m2.  We put everything together to get a quantumMonomialMultiplication.  After further testing we will put it into QCAlgebras.m2 (which is modeled on NCAlgebras.m2)
 
-Progess reports
+## Daily progess reports
 
 Progress at end of May 27:
 
@@ -73,21 +76,29 @@ Progress at end of May 30:
 
 We wrote a package called QuantumCohomology that implements the small quantum cohomology rings of ordinary Grassmannians as top-level rings in Macaulay2. Our algorithm for multiplication in these rings uses the quantum Pieri and quantum Giambelli formulas. We also created an interface to Anders Buch's Maple code.   
 
-To Do:
+## To do before we leave Boise:
+
+1) change s to a symbol, change q to a user input ring
+
+2) make getCoefficient exactly what we want
+
+## To do later:
 
 1) In ConformalBlocks package check that the total weight is in the root lattice before doing any computations (Assigned to Dave.  Use the Verify key as an option.)
 
-2) Link QuantumCohomology and ConformalBlocks (Assigned to Dave)
+2) Link QuantumCohomology and ConformalBlocks (Assigned to Dave).  --Include functions to switch from Dynkin labels (omegas) to partition notation
 
-2) Explore rearranging the orders of elements in a product to make it faster
+3) Explore rearranging the orders of elements in a product to make it faster (Robert)
 
-3) Quantum Pieri and Quantum Giambelli are completely combinatorial.  Implement in C in the engine for speed??  Or use Anders Buch's C code for this?
+4) Quantum Pieri and Quantum Giambelli are completely combinatorial.  Implement in C in the engine for speed??  Or use Anders Buch's C code for this?  (Assigned to ???)
 
-4) Write documentation and add tests
-  * Overview page in package documentation
-  * Tutorial in lieu of lots of documented function?
-  * Write tests for all the main functions
+5) Write documentation and add tests
+  * Overview page in package documentation (Assigned to Anna)
+  * Tutorial in lieu of lots of documented function? 
+  * Write tests for all the main functions (Assigned to all four of us)
 
-5) Further testing of QuantumCohomology against Anders Buch's Maple package.  In Boise Dave checked everything for r=2 and l=2 or 4.  
+6) Further testing of QuantumCohomology against Anders Buch's Maple package.  In Boise Dave checked everything for r=2 and l=2 or 4.  (Assigned to Dave, Robert, Corey)
 
-6)
+7) Write JSAG paper.
+
+8) Analyse algorithmic performance of factorization (Dave) versus quantum cohomology (Anna) versus enumerating lattice points in polytopes (look up).  Include in JSAG paper?
