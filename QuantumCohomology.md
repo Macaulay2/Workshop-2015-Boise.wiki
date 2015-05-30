@@ -51,9 +51,7 @@ Thanks Mike! :)
 
 3) We implemented a ring-free quantum Giambelli in RingfreeGiambelli.m2.  We put everything together to get a quantumMonomialMultiplication.  After further testing we will put it into QCAlgebras.m2 (which is modeled on NCAlgebras.m2)
 
-To Do:
-
-1) In ConformalBlocks package check that the total weight is in the root lattice before doing any computations
+Progess reports
 
 Progress at end of May 27:
 
@@ -68,4 +66,28 @@ We implemented the quantum Pieri rule, both sums.  First we tried using the Poly
 At the end of the day we started writing a "ring-free" Giambelli function (not complete yet) and studied how QCAlgebra implements multiplication.  We're now trying to set it up so that we can easily construct the small quantum cohomology.  
 
 Progress at end of May 29: 
-We have the quantum Giambelli function working, and a putative quantumMonomialMultiplication function.  We want to test lots of examples against Anders Buch's Maple program.  We are working on streamlining the interface to compare answers quickly and easily.  At the moment, there are still some bugs in the interface.  Meanwhile, Corey and Robert have been working with QCAlgebras.m2 to get it ready for quantumMonomialMultiplication to be installed.   
+
+We have the quantum Giambelli function working, and a putative quantumMonomialMultiplication function.  We want to test lots of examples against Anders Buch's Maple program.  We are working on streamlining the interface to compare answers quickly and easily.  At the moment, there are still some bugs in the interface.  Meanwhile, Corey and Robert have been working with QCAlgebras.m2 to get it ready for quantumMonomialMultiplication to be installed.
+
+Progress at end of May 30:
+
+We wrote a package called QuantumCohomology that implements the small quantum cohomology rings of ordinary Grassmannians as top-level rings in Macaulay2. Our algorithm for multiplication in these rings uses the quantum Pieri and quantum Giambelli formulas. We also created an interface to Anders Buch's Maple code.   
+
+To Do:
+
+1) In ConformalBlocks package check that the total weight is in the root lattice before doing any computations (Assigned to Dave.  Use the Verify key as an option.)
+
+2) Link QuantumCohomology and ConformalBlocks (Assigned to Dave)
+
+2) Explore rearranging the orders of elements in a product to make it faster
+
+3) Quantum Pieri and Quantum Giambelli are completely combinatorial.  Implement in C in the engine for speed??  Or use Anders Buch's C code for this?
+
+4) Write documentation and add tests
+  * Overview page in package documentation
+  * Tutorial in lieu of lots of documented function?
+  * Write tests for all the main functions
+
+5) Further testing of QuantumCohomology against Anders Buch's Maple package.  In Boise Dave checked everything for r=2 and l=2 or 4.  
+
+6)
