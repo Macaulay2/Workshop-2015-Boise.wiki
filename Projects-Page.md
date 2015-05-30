@@ -52,7 +52,7 @@ We wrote a package called QuantumCohomology that implements the small quantum co
 * Jeff Poskin
 * Robert Walker
 
-We implement a new type for ToricMaps for toric maps between normal toric varieties. We implemented several basic methods to test whether a map is an isomorphism, find inverses of isomorphisms, composition of toric maps, and pullbacks for Cartier divisors.
+We implement a new type "ToricMaps", for toric maps between normal toric varieties. We implemented several basic methods to test whether a map is an isomorphism, find inverses of isomorphisms, composition of toric maps, and pullbacks for Cartier divisors.
 
 ### [[Versal Deformations|VersalDeformations]]
 * Cesar Lozano Huerta
