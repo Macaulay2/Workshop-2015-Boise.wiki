@@ -4,7 +4,7 @@ We are making extensive use of the package VersalDeformations in order to establ
 
 Our Components package still only contains experimental code.
 
-In addition, we would like to implement methods to describe classical constructions for curves such as:
+In addition, we would like to implement methods to describe classical constructions for space curves such as:
 * Secant Space
 * Tangent Space
 * Osculating Plane
