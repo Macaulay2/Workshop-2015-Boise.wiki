@@ -23,7 +23,7 @@
 <tr><td><a href="https://sites.google.com/site/annakazanova/">Anna Kazanova</td><td>University of Georgia</td></tr>
 <tr><td>Robert Krone</td><td>Georgia Tech</td></tr>
 <tr><td><a href="http://www.math.harvard.edu/~lozano/">Cesar Lozano Huerta</td></td><td>Harvard University, UNAM</td></tr>
-<tr><td>Nicolette Meshkat</td><td>North Carolina State University</td></tr>
+<tr><td><a href="http://www4.ncsu.edu/~ncmeshka/">Nicolette Meshkat</td><td>North Carolina State University</td></tr>
 <tr><td><a href="http://www.math.tamu.edu/~atafirat/">Ata Firat Pir</td><td>Texas A&M University</td></tr>
 <tr><td>Jeff Poskin</td><td>University of Wisconsin</td></tr>
 <tr><td>Benjamin Reames</td><td>Auburn University</td></tr>
