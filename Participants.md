@@ -14,7 +14,7 @@
 <tr><td>Eliana Duarte</td><td>UIUC</td></tr>
 <tr><td>Nathan Fieldsteel</td><td>UIUC</td></tr>
 <tr><td><a href="http://dangrayson.com/">Dan Grayson</a></td><td>UIUC</td></tr>
-<tr><td>Nathan Grieve</td><td>McGill University</td></tr>
+<tr><td><a href="<a href="http://www.math.mcgill.ca/ngrieve/">Nathan Grieve<a/></td><td>McGill University</td></tr>
 <tr><td>Corey Harris</td><td>Florida State University</td></tr>
 <tr><td><a href="http://www.math.utah.edu/~dhernan/">Daniel Hernandez</a></td><td>University of Utah</td></tr>
 <tr><td><a href="http://www.math.ku.edu/~b101h187/">Brent Holmes</a></td><td>University of Kansas</td></tr>
