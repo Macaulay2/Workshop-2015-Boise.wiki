@@ -49,7 +49,7 @@ Thanks Mike! :)
 
 2) We implemented a ring-free quantum Pieri (both sums) in PieriSums.m2 and checked a few complicated examples against Anders Buch's Maple program.  They worked!
 
-
+3) We implemented a ring-free quantum Giambelli in RingfreeGiambelli.m2.  We put everything together to get a quantumMonomialMultiplication.  After further testing we will put it into QCAlgebras.m2 (which is modeled on NCAlgebras.m2)
 
 To Do:
 
@@ -66,3 +66,6 @@ Progress at end of May 28:
 We implemented the quantum Pieri rule, both sums.  First we tried using the Polyhedra package to enumerate the diagrams we needed in the first sum.  Enumerating them was fast but creating the polytope was slow.  Thus we wrote our own recursive functions instead.  
 
 At the end of the day we started writing a "ring-free" Giambelli function (not complete yet) and studied how QCAlgebra implements multiplication.  We're now trying to set it up so that we can easily construct the small quantum cohomology.  
+
+Progress at end of May 29: 
+We have the quantum Giambelli function working, and a putative quantumMonomialMultiplication function.  We want to test lots of examples against Anders Buch's Maple program.  We are working on streamlining the interface to compare answers quickly and easily.  At the moment, there are still some bugs in the interface, but we think both sides are computing correctly.  Meanwhile, Corey and Robert have been working with QCAlgebras.m2 to get it ready for quantumMonomialMultiplication to be installed.   
