@@ -36,6 +36,8 @@ The goal of this project is to increase the functionality of the package "Tensor
 * David Swinarski
 * Robert Williams
 
+We wrote a package called QuantumCohomology that implements the small quantum cohomology rings of ordinary Grassmannians as top-level rings in Macaulay2.  Our algorithm for multiplication in these rings uses the quantum Pieri and quantum Giambelli formulas.  We also created an interface to Anders Buch's Maple code.  
+
 ### [[Splines|Splines]]
 * [Daniel Irving Bernstein](http://www4.ncsu.edu/~dibernst/)
 * Michael DiPasquale
