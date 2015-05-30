@@ -31,4 +31,22 @@ Note also: Finite field sizes have increased since the last distribution! You ca
     R = ZZ[vars 0]
     R/sub(ideal"6",R)
 
-We also want to improve how fraction fields work in Macaulay2. Some grad students have worked on it, but it hasn't been a particularly good project for them. We also want to improve how Macaulay2 handles noncommutative rings (Frank Moore has done some of this) and local rings.
+We also want to improve how fraction fields work in Macaulay2. Some grad students have worked on it, but it hasn't been a particularly good project for them. We also want to improve how Macaulay2 handles noncommutative rings (Frank Moore has done some of this) and local rings (Mike would REALLY like this!)
+
+One of the reasons local rings have been on the back burner is that they can be done sort of by hand, but would be nice to have more natively implemented.
+
+> Question: Can you say a few words about the future of the journal JSAG: Journal of Software for Algebra and Geometry?
+
+This journal was started a few years ago with Greg Smith and Amelia Taylor as managing editors. One of the main reasons for this is to encourage package development in Macaulay2 AND a refereed publication. You also get a star for your package!
+
+Recently, the journal has expanded to include developers in [Singular](http://www.singular.uni-kl.de/) and [GAP] (http://www.gap-system.org/). This is meant to provide a professional incentive for time spent developing packages.
+
+> Question: What about "authors" vs. "contributing writers" for code or JSAG papers?
+
+This is tricky -- some packages have had many active developers over time, but authors moving on/off makes it hard to track contributions. While all contributors to a package should be acknowledged, it isn't clear what BEST way to do this is yet. Ask Mike or Dan for advice if unsure, and perhaps err on the side of giving more credit/authorship.
+
+> Question/Suggestion: Is anyone interested in working on a package for resolving singularities? This sounds hard, but could be really interesting.
+
+> Question: What should I do if I have trouble using the [Try Macaulay 2](http://habanero.math.cornell.edu:3690/) web interface?
+
+Try it out, and if you have any problems, PLEASE talk to Franziska Hinkelmann, Lars Kastner, and Mike Stillman about what the error was. Consider using it in your classes (undergraduate or graduate). There are still some things missing (PHCpack, Visualize, etc.), but not clear easiest way to implement those.
