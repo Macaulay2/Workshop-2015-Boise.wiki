@@ -1,5 +1,4 @@
 ### [[Algebraic Combinatorics|AlgebraicCombinatorics]]
-* Taylor Brysiewicz
 * Svenja Huntemann
 * Robert Krone
 
@@ -26,6 +25,7 @@ The goal of this project is to increase the functionality of the package "Tensor
 * Nicolette Meshkat
 * [Jeff Sommars](http://homepages.math.uic.edu/~sommars/)
 * [Jan Verschelde](http://www.math.uic.edu/~jan)
+
 
 ### [[Power Series|PowerSeries]]
 * Suprajo Das
