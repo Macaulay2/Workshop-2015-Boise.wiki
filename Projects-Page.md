@@ -33,6 +33,9 @@ The goal of this project was two-fold: to upgrade PHCpack and to apply PHCpack t
 * Nathan Grieve
 * Brent Holmes
 
+We discussed problems related to filtered algebras and their Hilbert Series.   
+One source of motivation for the problems we discussed was Lemma 3.1 of the paper G. Faltings and G. Wustholz, Diophantine approximations on projective spaces, Inventiones Mathematicae, 116, 109—138 (1994).  Our main goal was develop Macaulay2 code to work with classes of filtered algebras and their associated graded objects.
+
 ### [[Quantum Cohomology|QuantumCohomology]]
 * Corey Harris
 * Anna Kazanova
