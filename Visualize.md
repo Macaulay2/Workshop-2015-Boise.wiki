@@ -67,3 +67,33 @@ ability to zoom into a section of a graph;
 * [Example of Charge in Force Layout](http://bl.ocks.org/sathomas/1ca23ee9588580d768aa)  
 * [D3 Force Layout Internals](https://www.airpair.com/javascript/posts/d3-force-layout-internals)  
 * [Big List of D3 Examples](http://christopheviau.com/d3list/)
+
+#### Ideas
+
+### Splines
+Some data for partitions in the plane.
+
+--SmallExample:Star of Vertex 2D--
+V = {{0,0},{1,0},{1,1},{-1,1},{-2,-1},{0,-1}};
+F = {{0,2,1},{0,2,3},{0,3,4},{0,4,5},{0,1,5}};
+E = {{0,1},{0,2},{0,3},{0,4},{0,5}};
+
+--Schlegel Diagram Triangular Prism (nonsimplicial)--
+V={{-1,-1},{0,1},{1,-1},{-2,-2},{0,2},{2,-2}};
+F={{0,1,2},{0,1,3,4},{1,2,4,5},{0,2,3,5}};
+E={{0,1},{0,2},{1,2},{0,3},{1,4},{2,5},{3,4},{4,5},{3,5}};
+
+--Triangulation of Schlegel Diagram Triangular Prism--
+V={{-1,-1},{0,1},{1,-1},{-2,-2},{0,2},{2,-2}};
+F={{0,1,2},{1,2,4},{2,4,5},{0,2,5},{0,3,5},{0,1,3},{1,3,4}};
+E=unique flatten apply(F,f->subsets(s,2));
+
+--Schlegel Diagram of Cube--
+V={{-1,-1},{-1,1},{1,1},{1,-1},{-2,-2},{-2,2},{2,2},{2,-2}};
+F={{0,1,2,3},{0,1,4,5},{1,2,5,6},{2,3,6,7},{0,3,4,7}};
+E={{0,1},{1,2},{2,3},{0,3},{0,4},{1,5},{2,6},{3,7}};
+
+--Funky Pentagons--
+V={{-5,0},{-3,0},{-1,-4},{-1,4},{-1,-2},{-1,2},{0,-1},{0,1},{1,-2},{1,2},{1,-4},{1,4},{3,0},{5,0}};
+F={{0, 1, 4, 2}, {0, 1, 5, 3}, {8, 10, 13, 12}, {9, 11, 13, 12}, {1, 4, 6, 7, 5}, {2, 4, 6, 8, 10}, {3, 5, 7, 9, 11}, {6, 7, 9, 12, 8}};
+E={{0, 1}, {0, 2}, {0, 3}, {1, 4}, {1, 5}, {2, 4}, {2, 10}, {3, 5}, {3, 11}, {4, 6}, {5, 7}, {6, 7}, {6, 8}, {7, 9}, {8, 10}, {8, 12}, {9, 11}, {9, 12}, {10, 13}, {11, 13}, {12, 13}};
