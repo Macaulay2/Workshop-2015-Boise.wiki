@@ -3,3 +3,8 @@
 We are making extensive use of the package VersalDeformations in order to establish the number of components of the local Hilbert Scheme of some curves in P^3. Our aim is to create a package that will enable us to detect, at least, a lower bound on the number of smooth components. So far, we have obtained a sound comparison with the examples appearing in the documentation of VersalDeformations.
 
 Our Components package still only contains experimental code.
+
+In addition, we would like to implement methods to describe classical constructions for curves such as:
+* Secant Space
+* Tangent Space
+* Osculating Plane
