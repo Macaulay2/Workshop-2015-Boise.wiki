@@ -23,3 +23,4 @@
 * Write documentations. 
 * Create commands to make genericSymmetricTensor and genericSkewSymmetricTensor. 
 * Create a command to make Koszul flattenings. 
+* Create a command to perform group actions. 
