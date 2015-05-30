@@ -97,13 +97,13 @@
     * PHCpack
     * PosChar
 * Saturday 11AM-12PM
-    * Splines
-    * Toric Varieties
     * Visualize
+    * Toric Varieties
+    * Deformations
 * Saturday 2PM-3PM
     * Quantum Cohomology
     * PowSer
-    * ?
+    * Splines
 
 ## Location
 
