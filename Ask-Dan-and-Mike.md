@@ -43,6 +43,7 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
 ---
     path = append(path,"/User/YourDirectory/foo")
 ---
+
     In particular, you should consider adding files that you want to use to your local directory, which should be the third or fourth link listed in your path. Also, if there are particular functions that you would like to always use in your sessions (for example, pre-loading packages), you can add functions to your "init.m2" file (which is one folder down) at:
 
 ---
