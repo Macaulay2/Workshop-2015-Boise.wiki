@@ -49,4 +49,8 @@ This is tricky -- some packages have had many active developers over time, but a
 
 > Question: What should I do if I have trouble using the [Try Macaulay 2](http://habanero.math.cornell.edu:3690/) web interface?
 
-Try it out, and if you have any problems, PLEASE talk to Franziska Hinkelmann, Lars Kastner, and Mike Stillman about what the error was. Consider using it in your classes (undergraduate or graduate). There are still some things missing (PHCpack, Visualize, etc.), but not clear easiest way to implement those.
+Try it out, and if you have any problems, PLEASE talk to Franziska Hinkelmann, Lars Kastner, and Mike Stillman about what the error was. Consider using it in your classes (undergraduate or graduate). There are still some things missing (PHCpack, Visualize, etc.), but not clear easiest way to implement those. You can check out the [Interactive Shell](https://github.com/Macaulay2/InteractiveShell) on GitHub too. This is a good place to report errors or make requests.
+
+There are some really interesting errors that pop up -- for example, pasting text from webpages to Macaulay2 can throw errors, as unicode characters may LOOK the same but not be read into Macaulay2 the same way. If you run into others, just ask! Please try this out.
+
+There's also another way to use Macaulay2 in the cloud through [Sage Cloud](https://cloud.sagemath.com/). This has Macaulay2 (and several other open source software) installed and accessible via a virtual terminal session.
