@@ -60,6 +60,12 @@ ability to zoom into a section of a graph;
 * Wrote Macaulay2 method to export a 3 dimensional simplicial complex. (still need to write a template)
 * Wrote Export to TikZ function for visGraph.
  
+##### Sat, 30 May
+* Succeeded in a two-way communication between browser and M2;
+* Worked on implementation of Splines;
+* Started work on visualization of parametric surfaces;
+* Started adding more functionality to `visualize Graph`;
+
 
 #### D3 Tutorials  
 
