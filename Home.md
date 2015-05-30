@@ -12,4 +12,5 @@ This page is dedicated to the Macaulay2 workshop at Boise State University -- Bo
 + [[Future of M2]]
 + [[About Boise]] and travel information
 
-![Group Photo](https://github.com/Macaulay2/Workshop-2015-Boise/blob/master/Photos/IMG_1795.JPG)
+![Group Photo](https://github.com/Macaulay2/Workshop-2015-Boise/blob/master/Photos/IMG_1793.JPG)
+(Not pictured: Hiro Abo, Jeff Poskin)
