@@ -26,6 +26,7 @@ The goal of this project is to increase the functionality of the package "Tensor
 * [Jeff Sommars](http://homepages.math.uic.edu/~sommars/)
 * [Jan Verschelde](http://www.math.uic.edu/~jan)
 
+The goal of this project was two-fold: to upgrade PHCpack and to apply PHCpack to investigate the problem of structural identifiability. 
 
 ### [[Power Series|PowerSeries]]
 * Suprajo Das
