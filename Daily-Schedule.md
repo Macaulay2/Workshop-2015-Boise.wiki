@@ -102,7 +102,7 @@
     * Visualize
 * Saturday 2PM-3PM
     * Quantum Cohomology
-    * ?
+    * PowSer
     * ?
 
 ## Location
