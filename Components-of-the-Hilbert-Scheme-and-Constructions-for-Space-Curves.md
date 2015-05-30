@@ -6,7 +6,7 @@ Our Components package still only contains experimental code.
 
 **Constructions for curves in projective space**
 
-We would like to implement methods to describe classical constructions for space curves. For example, let C be a nondegenerate smooth space curve, then we want the equations for
-* Secant variety to C (in the Plucker coordinates),
-* Curve in the Grassmannian induced by tangent lines to C (in Plucker coordinates). 
+We are working towards an implementation of classical constructions for space curves. For example, let C be a nondegenerate smooth curve in projective 3-space. We want the equations of
+* Secant variety to C (in Plucker coordinates),
+* Curve in the Grassmannian induced by the tangent lines to C (in Plucker coordinates). 
 * Curve induced by the osculating planes of C.
