@@ -35,12 +35,16 @@ NOTES: This function should detect whether the input is a simplicial or polytopa
 
 The function should automatically homogenize the problem (i.e. compute splines on the cone over P) in order to make it graded, but there should be an option to turn off this automatic homogenization.
 
+STATUS: Done.  Detects whether input is simplicial or polytopal and employs different methods.  Has options to homogenize as well as a few different input options.
+
 **Task 1': Spline Module (High Priority)**
 
 INPUT: Same as for spline matrix
 OUTPUT: Matrix whose columns generate the module of splines
 
 NOTES: This is (quickly) done by taking generators of kernel of the spline matrix and getting rid of superfluous entries that encode 'cofactors.'
+
+STATUS: Done.
 
 **Task 1'': Table of Hilbert Function values**
 
@@ -49,12 +53,16 @@ OUTPUT: A table of Hilbert function values dim C^r_d(P) for d between n and m.
 
 NOTES: Unsure whether this should be a separate function.  Perhaps this function should also indicate when the Hilbert Polynomial of C^r(P) gives the correct value for dim C^r_d(P).
 
+STATUS: Done.
+
 **Task 2: The Spline Complex (High Priority)**
 
 INPUT: Same as for spline matrix
 OUTPUT: The Schenck-Stillman chain complex R/J whose top homology is the splines over the subdivision P
 
 NOTES: This function should also detect whether the input is a simplicial or polytopal complex.  It is much simpler to code this function when the complex is simplicial.  Currently the code for polytopal complexes relies on the package "Polyhedra" which, while it is extremely thorough, is very slow.
+
+STATUS: Pending.  Will continue to use Polyhedra code for now (except in simplicial case).  Hope to complete by end of workshop.
 
 **Task 3: Cofactor Matrix (Medium Priority)**
 
@@ -63,6 +71,8 @@ OUTPUT: Matrix whose kernel is (non-canonically isomorphic to) the module of spl
 
 NOTES: This matrix is in some sense dual to the spline matrix, and often smaller (so easier to deal with).
 
+STATUS: Pending.
+
 **Task 4: Schenck-Stillman Homology presentation (Medium Priority)**
 
 INPUT: Same as for spline matrix, except this should be a two dimensional complex
@@ -70,9 +80,13 @@ OUTPUT: The presentation (see Schenck-Stillman paper above) for H_0(J)
 
 NOTES:  It should be possible to code a similar presentation for central three dimensional complexes.
 
+STATUS: Pending.
+
 **Task 5: Code for Interacting with Peter Alfeld's Applet (Medium Priority)**
 
 I haven't looked at this yet but there is some existing code thanks to Alexei Kolesnikov at Towson.
+
+STATUS: Pending.
 
 # Tasks without existing code
 
@@ -90,6 +104,8 @@ NOTES:  Julianna Tymoczko would like to see the following things implemented ove
 5. Allow user to input a basis and have M2 compute multiplication table (if flow-up basis is known, will allow upper-triangular calculation)
 6.  Wish list: Computation of intersection homology per Braden-MacPherson.
 
+STATUS: 1. is done, as well as first half of 3.  All others are pending.
+
 **Task 7: Super-Smoothness (Medium Priority)**
 
 INPUT: A two-dimensional (for now) polytopal complex and two smoothness parameters r (global) and s (across vertices).
@@ -97,12 +113,16 @@ OUTPUT:  The module of splines which are differentiable of order r across edges 
 
 NOTES:  There is considerable interest in such splines in approximation theory.  This may not be too difficult to do.
 
+STATUS: Pending.  Hope to complete by end of workshop.
+
 **Task 8: Locally Supported Splines (Low Priority)**
 
 INPUT: A simplicial complex P, a smoothness parameter r, and a degree d
 OUTPUT: A locally supported (star-supported) basis for the splines of degree d, or an indication that no such basis exists.
 
 NOTES:  I have some bad brute-force ideas of how to do this.
+
+STATUS:  Pending.
 
 **Task 9: Nice Bases for Generalized Splines (Low Priority)**
 
@@ -118,9 +138,13 @@ OUTPUT: The module of piecewise polynomials over this cellular subdivision.
 
 NOTES: This could call the generalized splines function from Task 6.  There is at least some interest in such subdivisions from an applied perspective.
 
+STATUS: Pending.
+
 **Task 11: Interact with an open-source graphics program (Low priority)**
 
 This doesn't fall under splines proper, but it would be nice to have some interaction with an open-source graphics program which draws the polytopal complexes.  I have some code snippets to produce pictures in Mathematica, but not everybody has access to Mathematica.
+
+STATUS: Pending.
 
 Any more ideas?
 
