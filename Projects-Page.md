@@ -37,7 +37,7 @@ The goal of this project is to increase the functionality of the package "Tensor
 * Robert Williams
 
 ### [[Splines|Splines]]
-* Daniel Irving Bernstein
+* [Daniel Irving Bernstein](http://www4.ncsu.edu/~dibernst/)
 * Michael DiPasquale
 * Eliana Duarte
 * Gwyneth Whieldon
