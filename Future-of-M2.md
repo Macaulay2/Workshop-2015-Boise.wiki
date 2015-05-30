@@ -54,3 +54,21 @@ Try it out, and if you have any problems, PLEASE talk to Franziska Hinkelmann, L
 There are some really interesting errors that pop up -- for example, pasting text from webpages to Macaulay2 can throw errors, as unicode characters may LOOK the same but not be read into Macaulay2 the same way. If you run into others, just ask! Please try this out.
 
 There's also another way to use Macaulay2 in the cloud through [Sage Cloud](https://cloud.sagemath.com/). This has Macaulay2 (and several other open source software) installed and accessible via a virtual terminal session.
+
+> Question: Can we upload tutorials to the Macaulay2 webinterface?
+
+No, but you can give your students tutorials and have them load the tutorial themselves. We would love to have more users contribute tutorials to a repository of such things. Right now, the web interface is simple, so we don't necessarily want to overwhelm students.
+
+To write your own tutorials, you write them in SimpleDoc form, and a translator will turn your tutorial into an interactive Macaulay2 session with buttons.
+
+> Question: (Meta Question) Is there something like a Macaulay2 "style-guide"? When we were making a new type for our package, we created an option set that apparently wasn't the standard way of doing this with "verify". Where can we go to look this up? Also if a function is giving extra output, printLevel vs. verbose vs. verbosity? Or gbtrace?
+
+Check out the starter style-guide [here](http://wiki.macaulay2.com/Macaulay2/index.php?title=Packages_Style_Guide).
+
+On that note, after you have documentation and tests for your package -- even if it ISN'T completely done yet -- you should consider merging your changes with the main Macaulay2 branch. That way the package is OUT there, and Dan and Mike can make sure that it doesn't break as they update the main Macaulay2 distribution.
+
+> Question: Can we have a cool logo and/or tee-shirts like the other cool open-source software systems?
+
+That's a good idea! Currently Macaulay2's logo (as such) is the picture of the planets all lined up. If anyone is artistic, let me know.
+
+> Question: 
