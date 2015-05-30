@@ -70,7 +70,7 @@ ability to zoom into a section of a graph;
 
 #### Ideas
 
-#### Splines
+##### Splines
 Some data for partitions in the plane.
 
 --SmallExample:Star of Vertex 2D--
