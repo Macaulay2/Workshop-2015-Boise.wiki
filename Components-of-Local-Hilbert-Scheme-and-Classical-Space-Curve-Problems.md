@@ -4,7 +4,7 @@ We are making extensive use of the package VersalDeformations in order to establ
 
 Our Components package still only contains experimental code.
 
-In addition, we would like to implement methods to describe classical constructions for space curves such as:
-* Secant Space
-* Tangent Space
-* Osculating Plane
+In addition, we would like to implement methods to describe classical constructions for space curves such as: Let C be a nondegenerate smooth space curve, then we want the equations for
+* Secant variety to C,
+* Curve in the Grassmannian induced by tangent lines to C. 
+* Curve induced by the osculating planes of C.
