@@ -22,3 +22,4 @@
 ### To-do-list 
 * Write documentations. 
 * Create commands to make genericSymmetricTensor and genericSkewSymmetricTensor. 
+* Create a command to make Koszul flattenings. 
