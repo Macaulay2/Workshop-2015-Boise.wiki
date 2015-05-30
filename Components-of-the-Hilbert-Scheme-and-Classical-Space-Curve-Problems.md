@@ -4,7 +4,7 @@ We are making extensive use of the package VersalDeformations in order to establ
 
 Our Components package still only contains experimental code.
 
-**Classical constructions for curves in projective space.
+**Classical constructions for curves in projective space**
 
 We would like to implement methods to describe classical constructions for space curves. For example, let C be a nondegenerate smooth space curve, then we want the equations for
 * Secant variety to C (in the Plucker coordinates),
