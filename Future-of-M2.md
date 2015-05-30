@@ -1,4 +1,4 @@
-## Final Session for Macaulay 2 Workshop: Boise 2015
+## Final Session for Workshop: Boise 2015
 
 Idea behind Macaulay 2: Providing good infrastructure for mathematicians to perform their own research, and we want to make sure that what you really WANT is there.
 
