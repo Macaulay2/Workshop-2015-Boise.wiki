@@ -66,3 +66,5 @@ We implement a new type "ToricMaps", for toric maps between normal toric varieti
 * Ata Firat Pir
 * Branden Stone
 * Brett Barwick
+
+We would like to use various JavaScript libraries to visualize algebraic objects. For example, monomial ideals in two or three variables can be visualized on an integer lattice. With the Visualize.m2 package, a user can give M2 a monomial ideal and an interactive image of the lower boundary of the exponent set will be displayed in the default browser. We have also implemented this for graphs.
