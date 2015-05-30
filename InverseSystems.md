@@ -13,5 +13,9 @@
 * http://www.uibk.ac.at/mathematik/personal/oberst/oberstnoether1999
 * http://arxiv.org/pdf/math/0411574.pdf
 
+### Singular vectors: 
+* http://arxiv.org/abs/1210.8316
+
+
 ### Eigenvectors of tensors and algorithms for Waring decomposition:
 * http://arxiv.org/abs/1103.0203
