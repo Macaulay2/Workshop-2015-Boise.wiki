@@ -10,6 +10,8 @@
 * Zhibek Kadyrsizova
 * Emily Witt
 
+Our main goal was to write an efficient and fast algorithm for approximating F-thresholds. We improved some of the existing codes by making them more efficient and fast. We also implemented codes for the natural  generalizations of Frobenius powers of ideals and F-thresholds. In addition, we wrote a code for Fedder's criterion for F-purity of quotients of polynomial rings. 
+
 ### [[Tensors|InverseSystems]]
 * Hirotachi Abo
 * Roberto Barrera
