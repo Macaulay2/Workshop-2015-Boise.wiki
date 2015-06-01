@@ -35,7 +35,7 @@ Idea behind Macaulay 2: Providing good infrastructure for mathematicians to perf
 
 > One of the reasons local rings have been on the back burner is that they can be done sort of by hand, but would be nice to have more natively implemented.
 
-**Question:** Can you say a few words about the future of the journal JSAG: Journal of Software for Algebra and Geometry?
+**Question:** Can you say a few words about the future of the journal [JSAG: Journal of Software for Algebra and Geometry](http://j-sag.org)?
 
 > This journal was started a few years ago with Greg Smith and Amelia Taylor as managing editors. One of the main reasons for this is to encourage package development in Macaulay2 AND a refereed publication. You also get a star for your package!
 
