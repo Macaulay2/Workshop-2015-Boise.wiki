@@ -5,10 +5,11 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
 > Question 1: "How can I create a list with a LOT of variables, say indexed by a list of ordered pairs"
 
 * Answer: Use a sequence rather than a list to have your variables print out nicely. Ring variables are one of the most tricky parts inside of Macaulay2, so keeping track of them is key.
+* Example: ```x_(0,0) .. x_(2,2)``` or even ```x_(0,0) .. z_(2,2)```
 
 > Question 2: "How do I code up an algebra structure that includes a multiplication?"
 
-* Answer: You can do that, but it's not well supported (and will be missing, for example, the ability to do matrix multiplication.
+* Answer: You can do that, but it's not well supported (and will be missing, for example, the ability to do matrix multiplication).
 
 > Question 3: "Are there packages that can handle algebras, e.g. DG-algebras?"
 
@@ -61,6 +62,7 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
 > Question 7: What about calling the name of a package?
 
 * Answer: Use "toString PackageName" to refer to a package, and to see the list of loaded packages use "loadedPackages".
+* The title as a string can also be retrieved via ```package#"title"``` (e.g., ```loadPackage "FirstPackage"; FirstPackage#"title"```). (Similarly: ```"source file"```, ```"source directory"```, etc. Try ```keys FirstPackage``` to see what else is available.)
 
 > Question 8: When do you have to declare types of inputs/outputs of functions and when do you not?
 
@@ -118,6 +120,14 @@ Question session on [Macaulay2](http://www.math.uiuc.edu/Macaulay2/) at Workshop
     i2 : fold(times,L)
     o2 = 24
 ---
+
+* It doesn't need to be associative. E.g.,
+
+---
+    i1 : fold( (i,j) -> i-j , {1,2,3,4})
+    o1 = -8
+---
+
 > Question 12: How do a find a smallest subring that contains a given ideal?
 
 * Answer: Use "support", e.g.
