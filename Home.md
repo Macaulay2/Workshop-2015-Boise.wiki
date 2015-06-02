@@ -13,7 +13,7 @@ This page is dedicated to the Macaulay2 workshop at Boise State University -- Bo
 + [[About Boise]] and travel information
 
 ![Group Photo](https://github.com/Macaulay2/Workshop-2015-Boise/blob/master/Photos/IMG_1793.JPG)
-* front row: Julio Urenda, Cesar Lozano Huerta, Branden Stone, Gwynneth Whieldon
+* front row: Julio Urenda, Cesar Lozano Huerta, Branden Stone, Gwyneth Whieldon
 * second row: Erin Bela, Nicolette Meshkat, Eliana Duarte, Benjamin Reames, Jan Verschelde, Brett Barwick, Zach Teitler
 * third row: Daniel Hernandez, Emily Witt, David Bruce, Taylor Brysiewicz, Nathan Grieve, Brent Holmes, Suprajo Das, David Swinarski, Anna Kazanova, Mike Stillman, Michael Dipasquale, Dan Grayson
 * fourth and fifth rows: Zhibek Kadyrsizova, Jeff Sommars, Nathan Bliss, Corey Harris, Nathan Fieldsteel, Roberto Barrera, Daniel Bernstein, Robert Krone, Robert Williams, Robert Walker, Ata Firat Pir, Svenja Huntemann
