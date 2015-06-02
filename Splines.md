@@ -103,6 +103,7 @@ NOTES:  Julianna Tymoczko would like to see the following things implemented ove
 4. Compute multiplication table of basis found by M2
 5. Allow user to input a basis and have M2 compute multiplication table (if flow-up basis is known, will allow upper-triangular calculation)
 6.  Wish list: Computation of intersection homology per Braden-MacPherson.
+7. Minimal vs. minimum generating sets (over integers)
 
 STATUS: 1. is done, as well as first half of 3.  All others are pending.
 
