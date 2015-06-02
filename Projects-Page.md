@@ -47,6 +47,8 @@ We wrote a package called QuantumCohomology that implements the small quantum co
 * Eliana Duarte
 * Gwyneth Whieldon
 
+We began writing the package AlgebraicSplines for computations involving piecewise polynomials over pure, embedded, polyhedral complexes.  More details on the functions we coded can be found by clicking the Splines link above.
+
 ### [[Toric Varieties|ToricVarieties]]
 * Nathan Bliss
 * Nathan Fieldsteel
