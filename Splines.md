@@ -62,7 +62,7 @@ OUTPUT: The Schenck-Stillman chain complex R/J whose top homology is the splines
 
 NOTES: This function should also detect whether the input is a simplicial or polytopal complex.  It is much simpler to code this function when the complex is simplicial.  Currently the code for polytopal complexes relies on the package "Polyhedra" which, while it is extremely thorough, is very slow.
 
-STATUS: Pending.  Will continue to use Polyhedra code for now (except in simplicial case).  Hope to complete by end of workshop.
+STATUS: Done for simplicial.  Polyhedral is pending.
 
 **Task 3: Cofactor Matrix (Medium Priority)**
 
