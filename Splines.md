@@ -116,7 +116,7 @@ OUTPUT:  The module of splines which are differentiable of order r across edges 
 
 NOTES:  There is considerable interest in such splines in approximation theory.  This may not be too difficult to do.
 
-STATUS: Daniel has some initial code.
+STATUS: Daniel has some initial code in our GitHub file.
 
 **Task 8: Locally Supported Splines (Low Priority)**
 
@@ -147,23 +147,6 @@ STATUS: Pending.
 
 This doesn't fall under splines proper, but it would be nice to have some interaction with an open-source graphics program which draws the polytopal complexes.  I have some code snippets to produce pictures in Mathematica, but not everybody has access to Mathematica.
 
-STATUS: There has been some communication with the Visualiz 
+STATUS: There has been some communication with the Visualize team (particularly Brett Barwick and Branden Stone) about getting this set up.
 
 Any more ideas?
-
-# End of Day 1
-
-We have implemented a splineMatrix function (still needs testing and more documented examples illustrating features).
-
-*Accepts input ByFacets or ByLinearForms
-*Checks whether input is simplicial, if the input is simplicial then do not need to enter codim 1 faces
-*Checks whether input is hereditary, if not then throws an error
-*Still needed: If input is polytopal, have M2 compute codim one faces automatically
-
-#Possible Day 2 Goals:
-
-1. Work on code to compute codim one faces automatically in case of polytopal input to splineMatrix
-2. Get splineModule function done (this should be quick)
-2'. Get some methods set up for displaying hilbert function of spline module in nice ways, calculating when hilbert function agrees with hilbert polynomial, etc. (should be quick)
-3. Get cofactorMatrix up and running (should be fairly quick given today's work - should have same options as splineMatrix)
-4. Get started on splineComplex (this will probably the most complicated function).  Good initial goal is to get this working for simplicial complexes. (should get some people on this right away)
